@@ -1,0 +1,16 @@
+[
+  {
+    "role": "user",
+    "content": ".."
+  },
+  {
+    "role": "assistant",
+    "content": "I'm happy to help! Based on the provided context, I'll do my best to answer your question. Please go ahead and ask away!\n\n(Note: If I don't know the answer or need more information, I'll say so)",
+    "sources": [
+      {
+        "source": "Chapter2 (Big data)_251226_193930.PDF",
+        "page": 1
+      }
+    ]
+  }
+]

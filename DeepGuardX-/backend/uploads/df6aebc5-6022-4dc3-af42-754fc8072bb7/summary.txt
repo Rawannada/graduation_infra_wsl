@@ -1,0 +1,24 @@
+Here's a summary of the technical text:
+
+**Chapter 2: File System**
+
+* A file system is a way to store data digitally on storage devices like hard drives or flash memory.
+* Data is organized into files, which are stored in folders.
+* Each file has three main components:
+	+ Name (gives context)
+	+ Extension (indicates the file type, e.g. .exe for an executable file or .txt for a text file)
+	+ Icon (a visual representation of the file)
+
+The file system is managed by a File Management System.
+
+**Distributed File System (DFS)**
+
+* A DFS deals with multiple clusters or nodes.
+* It distributes data across these clusters, utilizing the computing power of each one.
+* The DFS has several components:
+	+ Location Transparency: allows files to be accessed without knowing their physical location
+	+ File Replication Component: ensures redundancy by duplicating files on different clusters
+
+The DFS also provides transparency features:
+
+	+ Feature Transparency: includes Location Transparency, Access Transparency, Naming Transparency, Replication Transparency, and Structure Transparency.
